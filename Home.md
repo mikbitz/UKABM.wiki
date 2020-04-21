@@ -1,2 +1,2 @@
 Welcome to the UKABM wiki!
-* About the possible UKABMStructure 
+* About the possible (UKABM Structure)[https://github.com/mikbitz/UKABM/wiki/UKABMStructure]
