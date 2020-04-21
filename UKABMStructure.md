@@ -1,15 +1,16 @@
 # Conceptual structure of the simulation from the point of view of interfacing data to it
 
-Conceptual Entities:
+Conceptual Entities (referring to the things in the RL that the simulation models):
 * _individuals_ - these belong to households and move around the 2D space according to their schedules
 * _households_ - households are at a location and have individuals as members 
 * _kinds of places_ - work, home, leisure, school etc., where people go to (ATM only home and work)
 * _places_ - instances with a location and kind of place
-* _kinds-of-trips_ - work, shopping, going for a walk, school, ...?
-* _trips_?? - will be needed if travelling on public transport (bus, train, plane) made of (travel) events
+* _kinds-of-trips_ - work, shopping, going for a walk, school etc.
+* _trips_ - will be needed if travelling on public transport (bus, train, plane) made of (travel) events
 
-Code entities:
+Code entities (types of object in the code that model the above, but not necessarily in a 1-1 fashion):
 * _model_ - the whole simulation
+* _agents_ - corresponding to the individuals above
 * _layers_ - 3D data from a geographic (GIS?) layer
-* _schedule_ - set of timed events
+* _timetable_ - set of timed events
 * _event_ - an agent moving from place to place
