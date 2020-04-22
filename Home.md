@@ -1,3 +1,3 @@
 Welcome to the UKABM wiki!
-* About the possible [[UKABM Structure|https://github.com/mikbitz/UKABM/wiki/UKABMStructure]]
-* Possible data sources 
+* The possible [[UKABM Structure|https://github.com/mikbitz/UKABM/wiki/UKABMStructure]]
+* [[Possible data sources|https://github.com/mikbitz/UKABM/wiki/Possible-Data-Sources]] 
