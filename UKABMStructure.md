@@ -11,6 +11,9 @@ Conceptual Entities (referring to the things in the RL that the simulation model
 Code entities (types of object in the code that model the above, but not necessarily in a 1-1 fashion):
 * _model_ - the whole simulation
 * _agents_ - corresponding to the individuals above
-* _layers_ - 3D data from a geographic (GIS?) layer
+* _places_ - locations where agents can be (ATM home or work)
+* _layers_ - 3D data from a geographic (GIS?) layer made of 
+* _points_ and
+* _paths_ ?
 * _timetable_ - set of timed events
 * _event_ - an agent moving from place to place
