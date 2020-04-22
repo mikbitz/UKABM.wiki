@@ -12,8 +12,8 @@ Code entities (types of object in the code that model the above, but not necessa
 * _model_ - the whole simulation
 * _agents_ - corresponding to the individuals above
 * _places_ - locations where agents can be (ATM home or work)
-* _layers_ - 3D data from a geographic (GIS?) layer made of 
-* _points_ and
-* _paths_ ?
-* _timetable_ - set of timed events
-* _event_ - an agent moving from place to place
+* _layers_ - 3D data from a geographic (GIS?) layer made of:
+ * _points_ and
+ * _paths_ ?
+* _timetable_ - set of timed events made of:
+ * _event_ - an agent moving from place to place
