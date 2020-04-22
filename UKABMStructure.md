@@ -3,8 +3,8 @@
 Conceptual Entities (referring to the things in the RL that the simulation models):
 * _kinds of individual_ - medical staff, delivery people, 
 * _individuals_ - these belong to households and move around the 2D space according to their schedules
-* _friend links_ - who is friends with whom
-* _relative links_ - who is a relative (parents & children)
+* _kinds of link_ - friends, child-of
+* _links_ - people one might visit/contact
 * _households_ - households are at a location and have individuals as members 
 * _kinds of places_ - work, home, leisure, school etc., where people go to (ATM only home and work)
 * _places_ - instances with a location and kind of place
