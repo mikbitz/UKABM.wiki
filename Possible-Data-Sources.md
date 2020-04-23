@@ -4,5 +4,5 @@ Including who might be 'in charge' of producing well-curated data from this and 
 * **WoldPop** -- Ruth Meyer to consider being the expert owner on this.
 
 # Other data sources, lists:
-* [Social data during the COVID-19 pandemic (NCRM))[https://www.ncrm.ac.uk/news/show.php?article=5580]]
+* [[Social data during the COVID-19 pandemic (NCRM)|[https://www.ncrm.ac.uk/news/show.php?article=5580]]
 * 
