@@ -1,0 +1,2 @@
+A list of other, relevant modelling projects:
+* ASSOCC - a social modelling project in NetLogo with cognitive agents. See [[their website|https://simassocc.org]] for a description and their [[GitHub repository|https://github.com/lvanhee/COVID-sim/tree/master/simulation_model]] for their code
