@@ -7,4 +7,5 @@ Including who might be 'in charge' of producing well-curated data from this and 
 # Other data sources, lists:
 * [[Social data during the COVID-19 pandemic (NCRM)|[https://www.ncrm.ac.uk/news/show.php?article=5580]]
 * [[UK Census Data (ONS)|https://www.ons.gov.uk/census]]
+* [[ONS data|https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsinvolvingcovid19bylocalareaanddeprivation]] broken down in a number of ways including age, sex, and MLSOA
 * [[Our world in data|https://ourworldindata.org/coronavirus]]
