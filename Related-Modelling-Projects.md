@@ -1,3 +1,4 @@
 A list of other, relevant modelling projects:
 * ASSOCC - a social modelling project in NetLogo with cognitive agents. See [[their website|https://simassocc.org]] for a description and their [[GitHub repository|https://github.com/lvanhee/COVID-sim/tree/master/simulation_model]] for their code, a summary paper about this is [[here|https://rofasss.org/2020/04/25/the-assocc-simulation-model/]]
 * The Imperial/Ferguson model, at [[Github|https://github.com/lvanhee/COVID-sim]] described [[here|https://spiral.imperial.ac.uk/handle/10044/1/77731]], based on previous, published models by Fergusson, namely in [[PNAS|https://www.pnas.org/cgi/doi/10.1073/pnas.0706849105]] and [[Nature|https://doi:10.1038/nature04795]]
+* [[A curated list of Covid19 simulation models|https://forum.comses.net/t/curated-list-of-coronavirus-modeling-resources/8252]] at CoMSeS.net
